@@ -1,0 +1,17 @@
+# Dependencies & build output
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# Keep original raw source files out of Git repo (optimized copies live in public/)
+/*.pdf
+/photo.jpeg
+/Codechef/
