@@ -115,5 +115,31 @@
     "downloadName": "SkillCertify_Certificates.pdf",
     "type": "pdf",
     "isBundle": true
+  },
+  {
+    "id": "saylor-certificates-bundle",
+    "title": "Saylor University \u2014 CS401: Operating Systems",
+    "provider": "Saylor University",
+    "thumbLabel": "SAYLOR",
+    "category": "Saylor",
+    "note": "1 Certificate",
+    "count": 1,
+    "file": "/certificates/Saylor_Certificates.pdf",
+    "downloadName": "Saylor_Certificates.pdf",
+    "type": "pdf",
+    "isBundle": true
+  },
+  {
+    "id": "nasscom-certificates-bundle",
+    "title": "NASSCOM \u2014 Acquiring Data",
+    "provider": "NASSCOM",
+    "thumbLabel": "NASSCOM",
+    "category": "NASSCOM",
+    "note": "1 Certificate",
+    "count": 1,
+    "file": "/certificates/NASSCOM_Certificates.pdf",
+    "downloadName": "NASSCOM_Certificates.pdf",
+    "type": "pdf",
+    "isBundle": true
   }
 ]
