@@ -69,7 +69,11 @@ export function CertificationsPage() {
               >
                 <MarbleCover
                   label={cert.thumbLabel}
-                  subtitle={`${cert.count} Certificates Combined`}
+                  subtitle={
+                    cert.count === 1
+                      ? 'Verified Certificate'
+                      : `${cert.count} Certificates Combined`
+                  }
                   aspect="card"
                 />
               </button>
@@ -89,7 +93,7 @@ export function CertificationsPage() {
                   </h2>
 
                   <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">
-                    {cert.count} Certificates
+                    {cert.count} {cert.count === 1 ? 'Certificate' : 'Certificates'}
                   </p>
                 </div>
 
@@ -142,7 +146,8 @@ export function CertificationsPage() {
               <div className="flex items-center justify-between gap-4 border-b border-slate-200 px-5 py-4 dark:border-white/10">
                 <div className="min-w-0">
                   <p className="font-mono text-[11px] font-medium text-slate-500 uppercase dark:text-slate-400">
-                    {selectedCert.provider} · {selectedCert.count} Certificates
+                    {selectedCert.provider} · {selectedCert.count}{' '}
+                    {selectedCert.count === 1 ? 'Certificate' : 'Certificates'}
                   </p>
                   <h3
                     id="cert-modal-title"

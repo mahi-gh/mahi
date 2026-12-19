@@ -63,5 +63,57 @@
     "downloadName": "IIT_Bombay_Certificates.pdf",
     "type": "pdf",
     "isBundle": true
+  },
+  {
+    "id": "hyring-certificates-bundle",
+    "title": "Hyring Certificates",
+    "provider": "Hyring",
+    "thumbLabel": "HYRING",
+    "category": "Hyring",
+    "note": "1 Certificate",
+    "count": 1,
+    "file": "/certificates/Hyring_Certificates.pdf",
+    "downloadName": "Hyring_Certificates.pdf",
+    "type": "pdf",
+    "isBundle": true
+  },
+  {
+    "id": "hackerrank-certificates-bundle",
+    "title": "HackerRank Certificates",
+    "provider": "HackerRank",
+    "thumbLabel": "HACKERRANK",
+    "category": "HackerRank",
+    "note": "1 Certificate",
+    "count": 1,
+    "file": "/certificates/HackerRank_Certificates.pdf",
+    "downloadName": "HackerRank_Certificates.pdf",
+    "type": "pdf",
+    "isBundle": true
+  },
+  {
+    "id": "testdome-certificates-bundle",
+    "title": "TestDome \u2014 SQL",
+    "provider": "TestDome",
+    "thumbLabel": "TESTDOME",
+    "category": "TestDome",
+    "note": "1 Certificate",
+    "count": 1,
+    "file": "/certificates/TestDome_Certificates.pdf",
+    "downloadName": "TestDome_Certificates.pdf",
+    "type": "pdf",
+    "isBundle": true
+  },
+  {
+    "id": "skillcertify-certificates-bundle",
+    "title": "SkillCertify \u2014 JavaScript Professional",
+    "provider": "SkillCertify",
+    "thumbLabel": "SKILLCERTIFY",
+    "category": "SkillCertify",
+    "note": "1 Certificate",
+    "count": 1,
+    "file": "/certificates/SkillCertify_Certificates.pdf",
+    "downloadName": "SkillCertify_Certificates.pdf",
+    "type": "pdf",
+    "isBundle": true
   }
 ]
