@@ -3,6 +3,8 @@ import { NavLink, Link, useLocation } from 'react-router-dom';
 import { Menu, X, Moon, Sun } from 'lucide-react';
 import { AnimatePresence, motion } from 'framer-motion';
 import { useTheme } from '../context/ThemeContext';
+import { PROFILE } from '../data/portfolio';
+import { assetUrl } from '../utils/assetUrl';
 
 export const NAV_ITEMS = [
   { to: '/', label: 'Home' },
@@ -44,8 +46,12 @@ export function Navbar() {
           to="/"
           className="group flex items-center gap-2.5 text-slate-900 transition-opacity hover:opacity-80 dark:text-slate-100"
         >
-          <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-slate-950 font-display text-sm font-bold text-white shadow-sm dark:bg-slate-100 dark:text-slate-950">
-            M
+          <span className="relative h-8 w-8 overflow-hidden rounded-full border border-slate-200 bg-slate-100 shadow-sm dark:border-white/20 dark:bg-[#171a21]">
+            <img
+              src={assetUrl(PROFILE.photoPath)}
+              alt="Maheswaran S"
+              className="h-full w-full scale-125 object-cover object-[50%_62%]"
+            />
           </span>
           <span className="font-display text-sm font-semibold tracking-tight text-slate-900 dark:text-white">
             Maheswaran S
