@@ -53,20 +53,10 @@ export function HomePage() {
           <motion.p
             initial={{ opacity: 0, y: 14 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.42, delay: 0.1 }}
-            className="mt-4 font-mono text-sm font-medium tracking-tight text-slate-600 dark:text-slate-300 sm:text-base"
+            transition={{ duration: 0.42, delay: 0.12 }}
+            className="mt-5 max-w-2xl text-base leading-relaxed text-slate-600 dark:text-slate-300 sm:text-lg"
           >
-            {PROFILE.tagline}
-          </motion.p>
-
-          <motion.p
-            initial={{ opacity: 0, y: 14 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.42, delay: 0.15 }}
-            className="mt-6 max-w-2xl text-base leading-relaxed text-slate-600 dark:text-slate-400 sm:text-lg"
-          >
-            A technology student and competitive programming enthusiast who enjoys solving
-            algorithmic problems and building practical, clean applications with modern tools.
+            A full-stack developer who is consistent in problem solving.
           </motion.p>
 
           <motion.div
